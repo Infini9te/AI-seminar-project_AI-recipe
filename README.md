@@ -1,1 +1,2 @@
-# AI-seminar-project_AI-recipe
+# Fridge2Recipe
+
